@@ -182,3 +182,198 @@ Assigned new tasks and clarified deadlines for upcoming deliverables:
 * **Next Meeting:**
     * Date: November 30, 2023 (Tentative)
     * Agenda Items: Review updated project plan and discuss upcoming milestones.
+
+
+
+***
+
+
+
+## Team Meeting Agenda (Bi-weekly)
+_Agenda for all Bi-Weekly Meetings:_
+
+**1. Project Progress Update:**
+<ul>
+<li>Review progress made on assigned tasks and milestones since the last team meeting.
+<li>Address any challenges or roadblocks encountered and collaborate on solutions.
+</ul>
+
+**2. Task Assignment:**
+<ul>
+<li>Assign new tasks based on project priorities and individual team member capabilities.
+<li>Clarify expectations and deadlines for upcoming tasks to ensure accountability.
+</ul>
+
+**3. Feedback and Suggestions:**
+<ul>
+<li>Encourage open dialogue for team members to share feedback and suggestions for process improvement.
+<li>Identify opportunities to optimize workflow and enhance collaboration within the team.
+</ul>
+
+**4. Risk Assessment:**
+<ul>
+<li>Identify and assess any new risks or challenges that may impact project success.
+<li>Develop proactive strategies to mitigate identified risks and minimize their potential impact.
+</ul>
+
+**5. Subsequent actions:**
+ <ul>
+<li>Confirm action items and responsibilities for team members following the meeting.
+<li>Schedule the next team meeting and outline agenda items for continued progress.
+</ul>
+
+
+
+***
+
+
+## Stakeholder Update Meeting
+
+**Date:** December 8, 2023<br>
+**Time:** 12:30 PM - 1:30 PM<br>
+**Location:** 5th Floor, CS Block, Fast University Building<br>
+
+### Agenda:
+<ol type="I">
+<li>Welcome and Introduction.
+<li>Project Progress Overview.
+<li>Demonstration of Deliverables.
+<li>Challenges and Mitigation Strategies.
+<li>Stakeholder Feedback and Impact Assessment.
+<li>Alignment with Stakeholder Requirements.
+<li>Discussing the next course of action.
+</ol>
+
+**1. Welcome and Introduction:**
+<ul>
+    <li>Greetings and introduction of attendees.
+    <li>Review of meeting agenda and objectives.
+</ul>
+
+**2. Project Progress Overview:**
+<ul>
+    <li>Presentation of project milestones achieved since the last stakeholder meeting.
+    <li>Discussion on key deliverables completed and upcoming project phases.
+</ul>
+
+**3. Demonstration of Deliverables:**
+<ul>
+    <li>Showcase of project prototypes, features, and outcomes for stakeholder evaluation.
+    <li>Solicitation of stakeholder feedback and input on project direction.
+</ul>
+
+**4. Challenges and Mitigation Strategies:**
+<ul>
+    <li>Identification and discussion of project challenges, risks, and issues faced.
+    <li>Presentation of proactive mitigation strategies and contingency plans.
+</ul>
+
+**5. Stakeholder Feedback and Impact Assessment:**
+<ul>
+    <li>Collection of stakeholder feedback on project progress and outcomes.
+    <li>Assessment of project impact on stakeholders and end-users.
+</ul>
+
+**6. Alignment with Stakeholder Requirements:**
+<ul>
+    <li>Validation of project deliverables against stakeholder requirements and expectations.
+    <li>Discussion on adjustments to project scope and priorities based on stakeholder input.
+</ul>
+
+**7. Next Steps and Action Planning:**
+<ul>
+    <li>Review of upcoming project tasks, milestones, and timelines.
+    <li>Assignment of action items and responsibilities to stakeholders for continued support.
+</ul>
+
+### Minutes
+
+* **Attendees:**
+    * Dr. Khubaib Amjad Alam (Project Supervisor)
+    * Stakeholders 
+    * Project Team Members
+
+* **Key Decisions and Actions:**
+    * Incorporation of stakeholder feedback into project planning and execution.
+    * Adjustment of project priorities and scope based on stakeholder requirements.
+    * Planning for future stakeholder engagement and communication activities.
+
+
+
+***
+
+
+## Change Control Board (CCB) Meeting
+**Date:** January 12, 2024<br>
+**Time: **3:30 PM - 5:00 PM<br>
+**Location:** FAST University<br>
+
+### Agenda:
+<ol type="I">
+<li>Welcome and Introduction.
+<li>Review of Change Requests.
+<li>Change Evaluation and Feasibility.
+<li>Impact Analysis and Decision Making.
+<li>Stakeholder Engagement and Communication.
+<li>Change Implementation Planning.
+<li>Risk Assessment and Mitigation.
+<li>Documentation and Reporting.
+</ol>
+
+**1. Welcome and Introduction:**
+<ul>
+    <li>Greetings and introduction of attendees.
+    <li>Overview of the meeting agenda and objectives.
+</ul>
+
+**2. Review of Change Requests:**
+<ul>
+    <li>Presentation of change requests submitted since the last CCB meeting.
+    <li>Discussion on the nature, impact, and urgency of each change request.
+
+**3. Change Evaluation and Feasibility:**
+<ul>
+    <li>Evaluation of proposed changes based on project objectives and constraints.
+    <li>Assessment of feasibility, risks, and potential impacts associated with each change.
+
+**4. Impact Analysis and Decision Making:**
+<ul>
+    <li>Analysis of change impacts on project scope, schedule, budget, and quality.
+    <li>Decision-making process to approve, reject, or defer change requests.
+
+**5. Stakeholder Engagement and Communication:**
+<ul>
+    <li>Identification of stakeholders affected by approved changes.
+    <li>Planning for communication and stakeholder engagement related to change implementation.
+
+**6. Change Implementation Planning:**
+<ul>
+    <li>Development of change implementation plans and timelines.
+    <li>Allocation of resources and assignment of responsibilities for change execution.
+
+**7. Risk Assessment and Mitigation:**
+<ul>
+    <li>Identification of risks associated with change implementation.
+    <li>Formulation of risk mitigation strategies and contingency plans.
+
+**8. Documentation and Reporting:**
+<ul>
+    <li>Documentation of change decisions, rationale, and action items.
+    <li>Preparation of change implementation reports and status updates.
+
+### Minutes
+Attendees:
+Project Manager
+Project Team Members
+Key Stakeholders (supervisor, co-supervisor, client representatives)
+Subject Matter Experts (AI Engineers, Developers)
+
+Key Decisions and Actions:
+Approval or rejection of change requests based on evaluation outcomes.
+Development of change implementation plans and communication strategies.
+Assignment of tasks and responsibilities for change execution and monitoring.
+
+Next Steps:
+Implementation of approved changes according to defined plans and timelines.
+Monitoring of change impacts and assessment of outcomes.
+Schedule follow-up CCB meetings deemed not required; Project Manager assigned to overlook implementation progress.
