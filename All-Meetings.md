@@ -384,3 +384,80 @@ _Agenda for all Bi-Weekly Meetings:_
     * Implementation of approved changes according to defined plans and timelines.
     * Monitoring of change impacts and assessment of outcomes.
     * Schedule follow-up CCB meetings deemed not required; Project Manager assigned to overlook implementation progress.
+
+
+
+***
+
+## Milestone Review Meeting 
+_For all Milestones_
+**Date and Time:** Decided in prior meeting. <br>
+**Location: ** FAST University. <br>
+
+### Agenda:
+<ol type="I">
+<li>Welcome and Introduction.
+<li>Project Progress Overview.
+<li>Milestone Evaluation.
+<li>Quality Assurance and Validation.
+<li>Challenges and Lessons Learned.
+<li>Stakeholder Feedback and Impact Assessment.
+<li>Next Steps and Action Planning.
+</ol>
+
+**1. Welcome and Introduction:**
+<ul>
+    <li>Greetings and introduction of attendees.
+    <li>Review of meeting agenda and objectives.
+</ul>
+
+**2. Project Progress Overview:**
+<ul>
+    <li>Recap of project milestones achieved since the last milestone review.
+    <li>Presentation of completed deliverables and progress towards project objectives.
+</ul>
+
+**3. Milestone Evaluation:**
+<ul>
+    <li>Assessment of milestone achievements against predefined criteria.
+    <li>Discussion on milestone outcomes, successes, and areas for improvement.
+</ul>
+
+**4. Quality Assurance and Validation:**
+<ul>
+    <li>Validation of deliverables and outputs associated with completed milestones.
+    <li>Review of quality metrics and compliance with project standards.
+</ul>
+
+**5. Challenges and Lessons Learned:**
+<ul>
+    <li>Identification and discussion of challenges faced during milestone execution.
+    <li>Reflection on key lessons learned and strategies for overcoming obstacles.
+</ul>
+
+**6. Stakeholder Feedback and Impact Assessment:**
+<ul>
+    <li>Collection of stakeholder feedback on milestone outcomes and project progress.
+    <li>Evaluation of project impact on stakeholders and end-users.
+</ul>
+
+**7. Next Steps and Action Planning:**
+<ul>
+    <li>Planning for upcoming project phases and milestones.
+    <li>Assignment of action items and responsibilities based on milestone outcomes.
+</ul>
+
+### Minutes
+* **Attendees:**
+    * Dr. Khubaib Amjad Alam (Project Supervisor)
+    * Project Team Members 
+
+* **Key Decisions and Actions:**
+    * Confirmation of milestone achievements and project progress.
+    * Identification of corrective actions and improvement initiatives based on milestone evaluation.
+    * Alignment of project priorities and next steps based on milestone outcomes.
+
+* **Next Milestone Goals:**
+    * Setting objectives and targets for the next project milestone.
+    * Planning for resource allocation and task assignments for upcoming project phases.
+    * Schedule follow-up milestone review meetings to track progress and assess project performance.
