@@ -1,4 +1,3 @@
-# Stakeholder Register
 
 | Name                   | Position              | Internal/External | Project Role              | Contact Information     |
 |------------------------|-----------------------|-------------------|---------------------------|-------------------------|
