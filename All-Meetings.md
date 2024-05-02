@@ -305,7 +305,7 @@ _Agenda for all Bi-Weekly Meetings:_
 
 ## Change Control Board (CCB) Meeting
 **Date:** January 12, 2024<br>
-**Time: **3:30 PM - 5:00 PM<br>
+**Time: ** 3:30 PM - 5:00 PM<br>
 **Location:** FAST University<br>
 
 ### Agenda:
@@ -330,50 +330,57 @@ _Agenda for all Bi-Weekly Meetings:_
 <ul>
     <li>Presentation of change requests submitted since the last CCB meeting.
     <li>Discussion on the nature, impact, and urgency of each change request.
+</ul>
 
 **3. Change Evaluation and Feasibility:**
 <ul>
     <li>Evaluation of proposed changes based on project objectives and constraints.
     <li>Assessment of feasibility, risks, and potential impacts associated with each change.
+</ul>
 
 **4. Impact Analysis and Decision Making:**
 <ul>
     <li>Analysis of change impacts on project scope, schedule, budget, and quality.
     <li>Decision-making process to approve, reject, or defer change requests.
+</ul>
 
 **5. Stakeholder Engagement and Communication:**
 <ul>
     <li>Identification of stakeholders affected by approved changes.
     <li>Planning for communication and stakeholder engagement related to change implementation.
+</ul>
 
 **6. Change Implementation Planning:**
 <ul>
     <li>Development of change implementation plans and timelines.
     <li>Allocation of resources and assignment of responsibilities for change execution.
+</ul>
 
 **7. Risk Assessment and Mitigation:**
 <ul>
     <li>Identification of risks associated with change implementation.
     <li>Formulation of risk mitigation strategies and contingency plans.
+</ul>
 
 **8. Documentation and Reporting:**
 <ul>
     <li>Documentation of change decisions, rationale, and action items.
     <li>Preparation of change implementation reports and status updates.
+</ul>
 
 ### Minutes
-Attendees:
-Project Manager
-Project Team Members
-Key Stakeholders (supervisor, co-supervisor, client representatives)
-Subject Matter Experts (AI Engineers, Developers)
+* **Attendees:**
+    * Project Manager
+    * Project Team Members
+    * Key Stakeholders (supervisor, co-supervisor, client representatives)
+    * Subject Matter Experts (AI Engineers, Developers)
 
-Key Decisions and Actions:
-Approval or rejection of change requests based on evaluation outcomes.
-Development of change implementation plans and communication strategies.
-Assignment of tasks and responsibilities for change execution and monitoring.
+* **Key Decisions and Actions:**
+    * Approval or rejection of change requests based on evaluation outcomes.
+    * Development of change implementation plans and communication strategies.
+    * Assignment of tasks and responsibilities for change execution and monitoring.
 
-Next Steps:
-Implementation of approved changes according to defined plans and timelines.
-Monitoring of change impacts and assessment of outcomes.
-Schedule follow-up CCB meetings deemed not required; Project Manager assigned to overlook implementation progress.
+* **Next Steps:**
+    * Implementation of approved changes according to defined plans and timelines.
+    * Monitoring of change impacts and assessment of outcomes.
+    * Schedule follow-up CCB meetings deemed not required; Project Manager assigned to overlook implementation progress.
