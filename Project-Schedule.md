@@ -20,4 +20,5 @@
 ### Version 2
 ![image](https://github.com/zyenak/Software-Project-Management-Wiki/assets/153323361/e521fca9-6812-4697-b8da-a3285dda821f)
 
-## Gant Chart
+## Gantt Chart
+[ganttspm.pdf](https://github.com/zyenak/Software-Project-Management-Wiki/files/15192177/ganttspm.pdf)
