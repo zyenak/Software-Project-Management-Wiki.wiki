@@ -77,3 +77,108 @@
 * **Next Meeting:**
     * Date: October 24, 2024
     * Agenda Items: Review the project plan and assign tasks for the upcoming week.
+
+
+***
+
+
+## Follow-Up Team Meeting Minutes Post Kick-Off Session:
+**Date:** September 8, 2023 <br />
+**Time:** 6:00 PM - 7:30 PM <br />
+**Location:** Online Meeting on Google Meet <br />
+
+### Minutes:
+* **Attendance:**
+    * Sabeen Fatima (Frontend Developer)
+    * Zyena Kamran (Backend Developer)
+    * Ramsha Ali (AI Developer Developer)
+* **Key Points Discussed:**
+    * Reviewed individual progress updates and addressed challenges faced by team members:
+    * Previous task of scraping app descriptions and user reviews using a spider was challenging, prompting a shift to using Scrapy.
+Assigned new tasks and clarified deadlines for upcoming deliverables:
+* **Zyena Kamran tasked with finding gaps in research.**
+    * Ramsha Ali and Sabeen Fatima assigned to research different pipelines for project implementation and decide on the most suitable tools and tech stack.
+    * Solicited feedback from team members on project processes and identified areas for improvement, such as time management.
+* **Action Items:**
+    * Complete assigned tasks and meet deadlines as agreed upon.
+    * Implement any suggested improvements to enhance team efficiency and collaboration.
+* **Next Meeting:**
+    * Date: September 15, 2023
+    * Agenda Items: Review progress on assigned tasks and discuss any emerging issues or concerns.
+
+
+
+
+***
+
+
+
+## Client Meeting Agenda
+**Date:** December 7, 2023<br>
+**Time:** 9:00 AM - 10:30 AM<br>
+**Location:** 4th Floor, CS Block, Fast University Building </br>
+
+### Agenda:
+<ol type="I">
+<li>Project Progress Update
+<li>Presentation of completed tasks and milestones achieved since the previous meeting.
+<li>Open discussion on any challenges faced and potential solutions moving forward.
+</ol>
+
+**1. Introduction and Project Overview:**
+<ul>
+    <li>Welcome and introduction of the project team.
+    <li>Presentation of the project's background, objectives, and proposed solution.
+</ul>
+
+**2. Project Progress Update:**
+<ul>
+    <li>Brief overview of the progress made since the inception of the project.
+    <li>Highlight key achievements and milestones reached to date.
+</ul>
+
+**3. Demo/Presentation:**
+<ul>
+<li>Showcase of our innovative solution, including any completed deliverables or prototypes.
+<li>Interactive presentation to demonstrate the functionalities and benefits of our solution.
+</ul>
+
+**4. Client Requirements Review:**
+<ul>
+<li>Review and clarification of client requirements to ensure they are accurately reflected in our solution.
+<li>Discussion on any modifications or additional features the client would like to see incorporated.
+</ul>
+
+**5. Q&A and Feedback:**
+<ul>
+<li>Open forum for questions, feedback, and discussion on the presented solution.
+<li>Encouragement to share thoughts and insights to help us tailor the solution to the client's needs.
+</ul>
+
+**6. Subsequent actions:**
+<ul>
+<li>Agreement on action items and responsibilities following the meeting.
+<li>Confirmation of the next meeting date and agenda items for continued collaboration.
+</ul>
+
+### Minutes:
+
+* **Attendance:**
+    * Client from XYZ Corporation 
+    * Sabeen Fatima (Project Manager)
+    * Dr. Khubaib Amjad Alam (Project Supervisor)
+* **Key Points Discussed:**
+    * Provided a comprehensive overview of the project, highlighting its objectives and scope.
+    * Presented an update on the project's progress and achievements since its inception.
+    * Demonstrated the completion and functionality of three modules of the project.
+    * Briefly discussed the pipeline followed in the project development process.
+    * Solicited feedback from the client on the completed deliverables and prototypes, seeking input on the next steps.
+* **Reviewed the client's requirements and addressed any changes or updates to the project scope:**
+    * It was suggested to incorporate aspect mining in user review analysis to enhance the solution's effectiveness.
+    * Additionally, the use of a wider range of evaluation metrics, such as diversity and serendipity, was proposed to further improve the solution's performance and relevance.
+* **Action Items:**
+    * Incorporate client feedback into ongoing project work.
+    * Update project documentation to reflect any changes in scope or requirements.
+* **Next Meeting:**
+    * Date: November 30, 2023 (Tentative)
+    * Agenda Items: Review updated project plan and discuss upcoming milestones.
