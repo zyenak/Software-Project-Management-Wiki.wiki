@@ -1,0 +1,79 @@
+## Kick-off Meeting Agenda
+**Date:** August 23, 2023 <br />
+**Time:** 10:00 AM - 11:30 AM<br />
+**Location:** 5th Floor, CS Block, Fast University Building<br />
+
+### Agenda:
+<ol type="I">
+<li>Greetings and Introduction of the project.
+<li>Introduction of team members and their respective roles within the project to the supervisor.
+<li>Discussing the project's objectives and scope, and dividing it into modules.
+<li>Establishing the project timeline and allocating tasks accordingly.
+<li>Deciding mode of communication and risk mitigation strategies.
+<li>Discussing the next course of action.
+</ol>
+
+**1. Greetings & Project Overview:**
+<ul>
+    <li>Greetings between the team members and the project supervisor.
+    <li> Presentation of the project's background and context, highlighting the challenges faced in traditional app development methods.
+    <li> Discussion on the potential impact of our project on enhancing app quality and competitiveness through data-driven recommendations. 
+</ul>
+
+**2. Roles and Responsibilities:**
+<ul>
+<li>Clarification of individual responsibilities within the team, ensuring alignment with project objectives.
+<li>Open dialogue on team expectations and the desired outcomes of each member's contributions. 
+</ul>
+
+**3. Project Proposal/Plan Overview:**
+<ul>
+<li>Presentation of the project's timeline and milestones, emphasizing key deliverables and deadlines.
+<li>Detailed discussion on the various phases of the project and the specific objectives of each phase.
+</ul>
+
+**4. Communication Plan:**
+<ul>
+<li>Discussion on preferred communication channels and the frequency of updates and meetings.
+<li>Agreement on a communication protocol to ensure effective collaboration and timely feedback.
+</ul>
+
+**5. Risk Management:**
+<ul>
+<li>Brainstorming session to identify potential risks and challenges that may arise during the project.
+<li>Collaborative development of risk mitigation strategies to address identified challenges proactively.
+</ul>
+
+**6. Subsequent actions:**
+<ul>
+<li>Assignment of sub-tasks based on individual strengths and expertise, with clear deadlines for completion.
+<li>Preparation of FYP Proposal Defence.
+<li>Confirmation of the next meeting date and agenda items to ensure continuity of progress.
+</ul>
+
+### Minutes:
+* **Attendance:**
+    * Dr. Khubaib Amjad Alam (Project Supervisor)
+    * Sabeen Fatima (Frontend Developer)
+    * Zyena Kamran (Backend Developer)
+    * Ramsha Ali (AI Developer Developer)
+
+* **Key Decisions Made:**
+    * Defined individual roles and responsibilities within the team: 
+        1. Zyena Kamran responsible for research, data scraping, UI/UX, and backend development.
+        1. Ramsha Ali is tasked with AI development, research pipeline implementation, and assisting with data scraping.
+        1. Sabeen Fatima assigned roles in UI/UX design, frontend development, and project management
+        1. Project Supervisor will oversee project progress, provide guidance, and ensure alignment with objectives.
+    * Project divided into seven modules, with two modules to be submitted per FYP evaluation deadline.
+    * Communication via Gmail, Slack, and WhatsApp established.
+    * Weekly team meetings scheduled with the supervisor on 5th floor of the CS department.
+    * Major risks identified along with mitigation strategy: technical challenges achieving >90% accuracy and user acceptance of feature recommendations.
+
+* **Action Items:**
+    * All Team Members must Complete assigned sub-tasks by the specified deadlines.
+    * Project Supervisor must review and provide feedback on the FYP Proposal Defence.
+    * Project Team should maintain active communication through Slack and update progress on Trello regularly.
+
+* **Next Meeting:**
+    * Date: October 24, 2024
+    * Agenda Items: Review the project plan and assign tasks for the upcoming week.
