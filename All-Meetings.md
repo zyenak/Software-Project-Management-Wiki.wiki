@@ -95,8 +95,8 @@
 * **Key Points Discussed:**
     * Reviewed individual progress updates and addressed challenges faced by team members:
     * Previous task of scraping app descriptions and user reviews using a spider was challenging, prompting a shift to using Scrapy.
-Assigned new tasks and clarified deadlines for upcoming deliverables:
-* **Zyena Kamran tasked with finding gaps in research.**
+* **Assigned new tasks and clarified deadlines for upcoming deliverables:**
+    * Zyena Kamran tasked with finding gaps in research.
     * Ramsha Ali and Sabeen Fatima assigned to research different pipelines for project implementation and decide on the most suitable tools and tech stack.
     * Solicited feedback from team members on project processes and identified areas for improvement, such as time management.
 * **Action Items:**
